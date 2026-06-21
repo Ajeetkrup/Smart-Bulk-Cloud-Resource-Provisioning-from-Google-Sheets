@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain-groq
+langgraph-checkpoint-redis
+httpx
+pydantic>=2.0
+pydantic-settings
+python-dotenv

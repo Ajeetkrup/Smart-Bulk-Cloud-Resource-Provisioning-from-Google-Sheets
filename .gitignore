@@ -1,0 +1,22 @@
+# ============================================================
+# Root-level .gitignore
+# ============================================================
+
+# Environment variables — NEVER commit secrets
+.env
+*.env.local
+*.env.*.local
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker override files
+docker-compose.override.yml
